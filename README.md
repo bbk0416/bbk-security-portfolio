@@ -1,29 +1,36 @@
 # BBK Security Portfolio
 
-대한민국 육군에서 **10년 이상 정보통신·정보보호 업무**를 수행하며 쌓은 취약점관리와 보안엔지니어링 경험을 정리한 공개 포트폴리오입니다.
+배병권의 공개 보안 포트폴리오입니다. 육군에서 수행한 네트워크·정보체계 운영, 취약점 분석·관리, 보안관제 및 위협분석 경험과 관련 개인 프로젝트를 정리했습니다.
 
-군에서 취약점을 식별한 뒤 담당부서와 조치하고, 끝났다고 보고된 뒤 다시 확인하는 일을 해왔습니다. 공개 페이지에는 그 경험과 관련된 자료만 정리했습니다. 해보지 않은 일이나 아직 확인되지 않은 성과는 넣지 않았습니다.
+웹 페이지: https://bbk0416.github.io/bbk-security-portfolio/
 
-## 주요 실적
+## 실무 경험
 
-- 취약점 1,138건 식별
-- 1,054건 조치 완료 확인
-- 조치율 92.6%
-- KVE 3건
-- Computers & Security 171 (2026), Article 105085 단독저자
+- **취약점관리:** 2021~2024년 1,138건 식별, 1,054건 조치 완료 확인(92.6%)
+- **네트워크·서버:** L2/L3·VLAN·OSPF 장애 대응, Solaris·CentOS 및 JEUS 운영, Shell Script 기반 점검·모니터링과 백업 복원
+- **보안관제·자동화:** Splunk SPL·lookup 구성, 안랩 SOAR 수동 상황등록·상태관리 기능 구현 및 초기 운영 적용
+- **보안기술 검증:** VMware vCenter·ESXi를 이용한 시험환경 구축·관리(상용 서비스 운영 아님)
 
-## 대표 프로젝트
+## 취약점 신고·대외활동
 
-- **VulnFlow** — 실무에서 해온 취약점 조치·재검증 흐름을 옮겨 만든 Free Public Beta
-- **KillWeb** — Computers & Security에 게재한 단독저자 연구와 재현 자료
-- **BreachScope** — Windows Event Log를 사건 흐름과 케이스로 연결하는 DFIR 도구
-- **VulnSignal** — KEV·EPSS·CPE를 이용한 취약점 인텔리전스 포트폴리오 MVP
+- **KVE 식별번호 3건:** KVE-2022-0820 / KVE-2024-0341 / KVE-2025-0231
+- **2026 CVD·VDP 시범사업:** 8개 서비스 점검, 7건 신고, 공식 유효 판정 5건(2건 무효)
+- **국가정보원 초청:** 2026.12.04 예정 CVD·VDP 관련 초청행사 안내 수신 및 요청자료 회신. 2026.12.01 기준 참석 전
+- **2023.10.12:** 대통령 주재 ‘청년 화이트해커와의 대화’ 참석
+- **CCE 2023:** 공공부문 준우승(팀) / **CyberNet 2023:** 한국 우승팀 참가 / **Locked Shields 2023:** 대한민국 Blue Team 네트워크 분야 참가
+- **2010:** 전국기능경기대회 컴퓨터정보통신 1위, Cisco Korea NetRiders 최우수상
 
-MCP-Guard, AuditSeal-CT, ORACLE-ZERO는 필요한 직무에서만 보조자료로 씁니다.
+## 연구·프로젝트
 
-## 공개 자료에서 뺀 내용
+- **KillWeb** — *Computers & Security* 171 (2026), Article 105085 단독저자. [DOI](https://doi.org/10.1016/j.cose.2026.105085) · [재현 자료](https://osf.io/gzs7k/)
+- **[VulnFlow](https://github.com/bbk0416/vulnflow)** — 취약점 조치·재검증 흐름을 구현한 공개 베타
+- **[BreachScope](https://github.com/bbk0416/BreachScope)** — Windows Event Log 기반 DFIR 도구(합성·통제 데이터 검증)
+- **VulnSignal** — KEV·EPSS·CPE 기반 취약점 인텔리전스 MVP
+- **MCP-Guard / AuditSeal-CT / ORACLE-ZERO** — 관련 직무에 따라 소개하는 보조 프로젝트
 
-개인정보, 군 내부정보, 취약점 신고 원문은 공개 페이지에 올리지 않았습니다. 합성 데이터나 로컬 테스트 결과는 실제 테스트 범위를 그대로 적었습니다.
+## 공개 범위
+
+군 내부자료, 개인정보, 취약점 신고 원문은 공개하지 않습니다. 개인 시험환경에서 확인한 내용과 실제 업무에 적용한 작업은 구분합니다.
 
 ## 로컬 확인
 
@@ -31,8 +38,4 @@ MCP-Guard, AuditSeal-CT, ORACLE-ZERO는 필요한 직무에서만 보조자료�
 python -m http.server 8000
 ```
 
-브라우저에서 `http://localhost:8000`을 열면 됩니다.
-
-## 배포
-
-GitHub Pages의 `main` 브랜치 루트에서 배포합니다.
+브라우저에서 `http://localhost:8000`을 열면 됩니다. GitHub Pages는 `main` 브랜치 루트에서 배포합니다.
